@@ -1,0 +1,17 @@
+# Secrets — never push these
+token.json
+credentials.json
+.env
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS
+.DS_Store
+
+# Claude local settings
+.claude/settings.local.json
+.claude/scheduled_tasks.lock
